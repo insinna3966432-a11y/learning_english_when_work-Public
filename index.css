@@ -1,3 +1,4 @@
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -8,6 +9,7 @@ body {
   height: 100vh;
   margin: 0;
   overflow: hidden;
+  background-color: #f8fafc; /* slate-50 fallback */
 }
 
 /* Custom scrollbar for cleaner look */
@@ -24,4 +26,9 @@ body {
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #94a3b8;
+}
+
+/* Utility to ensure text wrapping works in narrow panels */
+.break-words {
+  word-wrap: break-word;
 }
